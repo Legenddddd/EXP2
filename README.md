@@ -6,7 +6,7 @@ Li-Jun Zhao, Si-Yuan Zhang, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
 
 **SCIENTIA SINICA Informationis 2026**
 
-[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://scis.scichina.com/cn/2026/SSI-2025-0502.pdf)
+[![Paper](https://img.shields.io/badge/Paper-SSI%202026-B31B1B)](https://scis.scichina.com/cn/2026/SSI-2025-0502.pdf)
 
 </div>
 
