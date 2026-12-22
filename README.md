@@ -1,9 +1,16 @@
-<div align="center">    
- 
+<div align="center">
+
 # Progressively exploring and exploiting inference data to break fine-grained classification barriers
+
 Li-Jun Zhao, Si-Yuan Zhang, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
 
+**SCIENTIA SINICA Informationis 2026**
+
+[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://scis.scichina.com/cn/2026/SSI-2025-0502.pdf)
+
 </div>
+
+## 📚 Citation
 
 ```bibtex
 @article{Zhao_2026,
@@ -18,22 +25,26 @@ Li-Jun Zhao, Si-Yuan Zhang, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
    month=Feb }
 ```
 
-## Requirements
+## 🛠️ Requirements
+
 - [PyTorch >= version 1.1](https://pytorch.org)
 - tqdm
 
-## Datasets
+## 📦 Data Preparation
+
 We follow [FSCIL](https://github.com/xyutao/fscil) setting to use the same data index_list for training.  For newly introduced fine-grained datasets, we also provide the corresponding index_list.
 
 Please download the dataset before you run the code. For CIFAR100, the dataset will be download automatically.  
 
 
 
-## Scripts
+## 🚀 Training and Evaluation
+
 Running the shell script ```run.sh``` will train and evaluate the model with hyperparameters matching our paper.
 
     
-## Acknowledgment
+## 🙏 Acknowledgment
+
 Our project references the codes in the following repos.
 
 - [CEC](https://github.com/xyutao/fscil)
